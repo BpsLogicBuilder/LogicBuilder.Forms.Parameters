@@ -14,7 +14,7 @@
 		<EmbedUntrackedSources>true</EmbedUntrackedSources>
     <Description>The ConnectorParameters class holds information about the Connector Shape on the flow diagram including additional metadata which typically carries information about a UI button (represented by the connector) and its behaviors.</Description>
     <PackageRequireLicenseAcceptance>true</PackageRequireLicenseAcceptance>
-		<PackageReleaseNotes>Add dummy constructor to make configuration easier.</PackageReleaseNotes>
+		<PackageReleaseNotes>Remove CustomMethodOperatorParameters for safety.</PackageReleaseNotes>
     <PackageTags>logic-builder rules connector</PackageTags>
     <Copyright>Copyright © BPS 2017</Copyright>
     <RepositoryUrl>https://github.com/BpsLogicBuilder/LogicBuilder.Forms.Parameters</RepositoryUrl>
@@ -36,12 +36,12 @@
 
   <ItemGroup>
     <PackageReference Include="LogicBuilder.Attributes" Version="2.0.6" />
-    <PackageReference Include="LogicBuilder.Structures" Version="8.0.1" />
-    <PackageReference Include="MinVer" Version="7.0.0">
+    <PackageReference Include="LogicBuilder.Structures" Version="8.1.2-alpha.0.3" />
+    <PackageReference Include="MinVer" Version="8.0.0">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
-    <PackageReference Include="Microsoft.SourceLink.GitHub" Version="10.0.300" PrivateAssets="All" />
+    <PackageReference Include="Microsoft.SourceLink.GitHub" Version="11.0.101" PrivateAssets="All" />
   </ItemGroup>
 
 </Project>

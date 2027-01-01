@@ -1,4 +1,5 @@
 using LogicBuilder.Forms.Parameters.Expressions;
+using System;
 
 namespace LogicBuilder.Forms.Parameters.Tests.Expressions
 {
@@ -106,6 +107,14 @@ namespace LogicBuilder.Forms.Parameters.Tests.Expressions
 
             // Assert
             Assert.Same(newArgs, parameters.Args);
+        }
+
+        public class CustomMethodOperatorParameters(Type declaringType, string methodName, string[] parameterTypeNames, IExpressionParameter[] args) : IExpressionParameter
+        {
+            public Type DeclaringType { get; set; } = declaringType;
+            public string MethodName { get; set; } = methodName;
+            public string[] ParameterTypeNames { get; set; } = parameterTypeNames;
+            public IExpressionParameter[] Args { get; set; } = args;
         }
     }
 }

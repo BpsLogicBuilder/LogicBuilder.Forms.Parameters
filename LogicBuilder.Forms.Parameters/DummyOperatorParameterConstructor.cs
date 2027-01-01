@@ -30,7 +30,6 @@ namespace LogicBuilder.Forms.Parameters
         ConvertToNumericTimeOperatorParameters convertToNumericTimeOperatorParameter,
         ConvertToStringOperatorParameters convertToStringOperatorParameter,
         CountOperatorParameters countOperatorParameter,
-        CustomMethodOperatorParameters customMethodOperatorParameter,
         DateOperatorParameters dateOperatorParameter,
         DayOperatorParameters dayOperatorParameter,
         DistinctOperatorParameters distinctOperatorParameter,
