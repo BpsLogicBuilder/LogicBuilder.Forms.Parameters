@@ -1,3 +1,4 @@
+* 2027-01-01 - AB#302: Access GitHub packages in Test job.
 * 2027-01-01 - AB#302: Remove CustomMethodOperatorParameters for safety.
 * 2026-07-29 - AB#170: Updating package release notes.
 * 2026-07-29 - AB#205: Remove unused using statements
